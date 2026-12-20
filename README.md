@@ -46,7 +46,7 @@ late events: 19, duplicates dropped: 45
 `make live` replays an hour of traffic at 60× speed while the processor follows the log; open
 <http://localhost:8000> and watch amber (early) windows turn blue (final) as the watermark passes them.
 
-## Design decisions (interview notes)
+## Design decisions 
 
 **Event time, not processing time.** A purchase made at 08:29:58 that reaches the server at 08:30:03 belongs to
 the 08:29 window. Windows are keyed by the event's own timestamp, so results do not depend on network delays
